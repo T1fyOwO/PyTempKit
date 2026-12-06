@@ -1,5 +1,5 @@
 [project]
-name = "pytemp"
+name = "pytherm"
 version = "0.1.0"
 description = "An Easy-to-use Python Library To Convert Temperatures."
 readme = "README.md"
