@@ -1,5 +1,6 @@
+
 [project]
-name = "pytherm"
+name = "pytempkit"
 version = "0.1.0"
 description = "An Easy-to-use Python Library To Convert Temperatures."
 readme = "README.md"
@@ -7,6 +8,12 @@ requires-python = ">=3.9"
 license = "MIT"
 authors = [
     { name = "T1fy" }
+]
+keywords = ["python", "temperature", "conversion", "celsius", "fahrenheit", "kelvin", "rankine"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering"
 ]
 
 [build-system]
