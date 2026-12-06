@@ -21,7 +21,7 @@ PyTempKit is a lightweight Python library designed to make temperature conversio
 pip install pytempkit
 ```
 
-*PyTempKit is not yet published on PyPI.*
+*PyTempKit is published on PyPI at https://pypi.org/project/pytempkit.*
 
 ## Usage
 
