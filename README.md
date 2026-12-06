@@ -1,9 +1,8 @@
-
-# PyTherm
+# PyTempKit
 
 **An Easy-to-use Python Library To Convert Temperatures.**
 
-PyTherm is a lightweight Python library designed to make temperature conversions simple and convenient.
+PyTempKit is a lightweight Python library designed to make temperature conversions simple and convenient.
 
 ## Features
 
@@ -19,18 +18,18 @@ PyTherm is a lightweight Python library designed to make temperature conversions
 ## Installation
 
 ```bash
-pip install pytherm
+pip install pytempkit
 ```
 
-*PyTherm is not yet published on PyPI.*
+*PyTempKit is not yet published on PyPI.*
 
 ## Usage
 
 ```python
-import pytherm
+import pytempkit
 
 # Convert 100 Fahrenheit to Kelvin
-result = pytherm.convert.fahrenheit(100, "K")
+result = pytempkit.convert.fahrenheit(100, "K")
 
 print(result)
 ```
@@ -39,10 +38,10 @@ print(result)
 
 Each function converts FROM the unit specified by its name TO the unit provided in `Convert_To`.
 
-- `pytherm.convert.celsius(Value, Convert_To)`
-- `pytherm.convert.fahrenheit(Value, Convert_To)`
-- `pytherm.convert.kelvin(Value, Convert_To)`
-- `pytherm.convert.rankine(Value, Convert_To)`
+- `pytempkit.convert.celsius(Value, Convert_To)`
+- `pytempkit.convert.fahrenheit(Value, Convert_To)`
+- `pytempkit.convert.kelvin(Value, Convert_To)`
+- `pytempkit.convert.rankine(Value, Convert_To)`
 
 ## Supported Unit Inputs
 
@@ -56,14 +55,14 @@ Unit inputs are case-insensitive.
 ## Examples
 
 ```python
-import pytherm
+import pytempkit
 
-print(pytherm.convert.fahrenheit(100, "K"))
-print(pytherm.convert.celsius(25, "F"))
-print(pytherm.convert.kelvin(300, "R"))
-print(pytherm.convert.rankine(100, "C"))
+print(pytempkit.convert.fahrenheit(100, "K"))
+print(pytempkit.convert.celsius(25, "F"))
+print(pytempkit.convert.kelvin(300, "R"))
+print(pytempkit.convert.rankine(100, "C"))
 ```
 
 ## License
 
-PyTherm is licensed under the MIT License.
+PyTempKit is licensed under the MIT License.
